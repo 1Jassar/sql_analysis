@@ -3,6 +3,19 @@
 ## Overview
 This project explores the impact of social media usage on students. Using SQL, I analyzed the `students_social_media_addiction` dataset to identify correlations between social media habits and key factors such as academic performance, sleep patterns, mental health, and personal relationships.
 
+## Dashboard
+
+![Student social media addiction dashboard](dashboard.png)
+
+[Download the Power BI file](student_addiction.pbix)
+
+## Key Findings
+
+- **WhatsApp, Snapchat and TikTok** users have the highest average addiction scores (about 7.5).
+- **Snapchat and WhatsApp** users sleep the least (5.7 and 5.9 hours on average), while LINE users sleep the most (8.4 hours).
+- **Mental health scores drop as daily usage increases**, from 9 among the lightest users to a low of 4.6 at around 7 hours a day.
+- **Less sleep goes with a higher academic impact.** Nearly all students sleeping under 6 hours say social media affects their studies, while those sleeping 9+ hours say it doesn't.
+- **Conflicts over social media are similar across genders** (2.93 average for females, 2.76 for males).
 ## How I Got the Answers
 The analysis addresses 8 key questions. Below is the logic and methodology used for each SQL query:
 
